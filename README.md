@@ -2,7 +2,7 @@
 
 Site officiel du Comité MAP-MGSS de l'Université de Moncton, l'association des étudiantes et étudiants de la Maîtrise en administration publique (MAP) et de la Maîtrise en gestion des services de santé (MGSS).
 
-En ligne : https://comitemapmgss-ui.github.io/site-comite-map-mgss/
+En ligne : https://comiteapgss.github.io/ (bientôt : comiteapgss.ca)
 
 ## Contenu
 
