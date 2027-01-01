@@ -189,8 +189,8 @@ section{padding:88px 0}.lead{font-size:1.08rem;color:var(--mut);max-width:44em;m
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:40px}
 .member{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
 .member.pres{background:var(--blue);border-color:var(--blue);color:#fff}
-.av{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 1.05rem "Plus Jakarta Sans",sans-serif;background:light-dark(#e3edf8,#1d3a60);color:var(--link)}
-.pres .av{background:var(--gold);color:#1d1400}
+.av{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;background:light-dark(#e3edf8,#1d3a60);border:3px solid light-dark(#e3edf8,#1d3a60)}
+.pres .av{border-color:var(--gold)}
 .member small{display:block;font-size:.82rem;color:var(--mut);font-weight:600;line-height:1.3}
 .pres small{color:#cfe0f3}
 .member b{display:block;font:700 1.02rem/1.35 "Plus Jakarta Sans",sans-serif;margin-top:3px}
@@ -483,12 +483,11 @@ footer a{color:var(--mut)}
 <script>
 {
 const team=[
-["Présidence","Ladji Dosso",1],["Vice-présidence interne","Kadidia Keita"],["Vice-présidence administrative","Dayana Marie Thedal"],
-["Vice-présidence aux finances","Jean Joel"],["Vice-présidence externe","Yvon Zambo"],
-["Vice-présidence aux activités et événements","Mariane Ndoumbe"],["Vice-présidence aux activités et événements","Satirath Liamidi"],
-["Vice-présidence académique","Michel Gbamou"],["Vice-présidence académique","Jeanne Ndoukou"]];
-const ini=n=>n.split(" ").filter(Boolean).map(w=>w[0]).slice(0,2).join("");
-document.getElementById("team").innerHTML=team.map(([r,n,p])=>`<div class="member${p?" pres":""}"><span class="av" aria-hidden="true">${ini(n)}</span><div><small>${r}</small><b>${n}</b></div></div>`).join("");
+["Présidence","Ladji Dosso","ladji",1],["Vice-présidence interne","Kadidia Keita","kadidia"],["Vice-présidence administrative","Dayana Marie Thedal","dayana"],
+["Vice-présidence aux finances","Jean Joel","jeanjoel"],["Vice-présidence externe","Yvon Zambo","yvon"],
+["Vice-présidence aux activités et événements","Mariane Ndoumbe","mariane"],["Vice-présidence aux activités et événements","Satirath Liamidi","satirath"],
+["Vice-présidence académique","Michel Gbamou","michel"],["Vice-présidence académique","Jeanne Ndoukou","jeanne"]];
+document.getElementById("team").innerHTML=team.map(([r,n,f,p])=>`<div class="member${p?" pres":""}"><img class="av" src="assets/img/bureau-${f}.webp" alt="Photo de ${n}" width="72" height="72" loading="lazy"><div><small>${r}</small><b>${n}</b></div></div>`).join("");
 
 const axes=[
 {n:"1",t:"Vivre et grandir ensemble",i:[
